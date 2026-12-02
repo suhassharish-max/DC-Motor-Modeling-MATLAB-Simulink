@@ -1,0 +1,11 @@
+# MATLAB / Simulink
+*.asv
+*.m~
+*.mat
+*.slxc
+slprj/
+*.mex*
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
